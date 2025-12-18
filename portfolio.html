@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: lightgrey;
+            color: black;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: black;
+            text-align: right;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        section, article {
+            background-color: white;
+            margin: 15px auto;
+            padding: 15px;
+            width: 80%;
+            max-width: 800px;
+            border-radius: 5px;
+        }
+
+        h2 {
+            text-align: center;
+            color: grey;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+        }
+
+        th, td {
+            padding: 8px;
+            text-align: center;
+        }
+
+        th {
+            background-color: white;
+        }
+
+        form label {
+            font-weight: bold;
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 12px;
+            border: 1px solid #ccc;
+        }
+
+        form input[type="submit"] {
+            background-color: grey;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+        }
+
+        footer {
+            background-color: grey;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Sumita Vanjar</h1>
+        <p>IT Student</p>
+    </header>
+
+
+    <nav>
+        <a href="">About</a>
+        <a href="">Skills</a>
+        <a href="">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <article>
+            <p>
+                I am an IT student with a strong interest in web development.
+                I am learning HTML, CSS, and JavaScript and enjoy creating
+                simple and user-friendly websites. I am always eager to learn
+                new skills and improve my technical knowledge.
+            </p>
+        </article>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+        </ul>
+        <table>
+    <tr>
+        <th>Year</th>
+        <th>CGPA</th>
+    </tr>
+    <tr>
+        <td>1st Year</td>
+        <td>8.2</td>
+    </tr>
+    <tr>
+        <td>2nd Year</td>
+        <td>8.5</td>
+    </tr>
+    <tr>
+        <td>3rd Year</td>
+        <td>8.8</td>
+    </tr>
+</table>
+
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form>
+            <label>Name</label>
+            <input type="text" required>
+
+            <label>Email</label>
+            <input type="email" required>
+
+            <label>Contact Number</label>
+            <input type="number" required>
+
+            <label>Message</label>
+            <textarea rows="4"></textarea>
+
+            <input type="submit" value="Submit">
+        </form>
+    </section>
+
+    <footer>
+        <p>© Sumita Vanjar</p>
+    </footer>
+
+</body>
+</html>
