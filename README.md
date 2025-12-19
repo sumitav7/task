@@ -1,7 +1,9 @@
 # my personal introduction
-my name is sumita vanjar
-I am currently a BCA third year student.
+I’m Sumita Vanjar, a BCA final-year student passionate about full-stack web development. I’m learning the MERN stack and enjoy building real-world web applications. I’m eager to learn, explore new technologies, and grow as a Full Stack Developer.
 
 # training goal
-My goal for the MERN Stack internship is to gain practical, hands-on experience in full-stack web development using MongoDB, Express.js, React.js, and Node.js.
-Understand real-world project development
+- My goal for the MERN Stack internship is to gain practical, hands-on experience in  full-stack web development.
+- Use Git and GitHub for version control and team collaboration
+- Improve problem-solving, debugging, and coding best practices
+- Integrate front-end and back-end
+- Gain experience with real-world projects and teamwork
