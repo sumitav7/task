@@ -8,10 +8,4 @@ I’m Sumita Vanjar, a BCA final-year student passionate about full-stack web de
 - Integrate front-end and back-end
 - Gain experience with real-world projects and teamwork
 - 
-task 
 
- Day 1: Development Environment Setup
- Day 2: Git Basics & Documentation
- Day 3: Git Branching & Merging
- Day 4: HTML Fundamentals
- Day 5: CSS Fundamentals
