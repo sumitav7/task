@@ -7,3 +7,4 @@ I’m Sumita Vanjar, a BCA final-year student passionate about full-stack web de
 - Improve problem-solving, debugging, and coding best practices
 - Integrate front-end and back-end
 - Gain experience with real-world projects and teamwork
+
