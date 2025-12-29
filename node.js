@@ -1,12 +1,10 @@
 const readline = require("readline");
 
-// Create readline interface
 const rl = readline.createInterface({
     input: process.stdin,
     output: process.stdout
 });
 
-// Ask first number
 rl.question("Enter first number: ", function (n1) {
     n1 = parseFloat(n1);
 
@@ -16,10 +14,9 @@ rl.question("Enter first number: ", function (n1) {
         return;
     }
 
-    // Ask operator
     rl.question("Enter operator (+, -, *, /): ", function (operator) {
 
-        // Ask second number
+    
         rl.question("Enter second number: ", function (n2) {
             n2 = parseFloat(n2);
 
